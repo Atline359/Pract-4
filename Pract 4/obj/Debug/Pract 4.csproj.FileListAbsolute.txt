@@ -1,0 +1,2 @@
+C:\Users\Пользователь\RiderProjects\Pract 4\Pract 4\obj\Debug\Pract 4.csproj.AssemblyReference.cache
+C:\Users\Пользователь\RiderProjects\Pract 4\Pract 4\obj\Debug\Pract 4.csproj.CoreCompileInputs.cache
